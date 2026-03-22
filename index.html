@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>McGruder & Sons Contracting LLC</title>
+  <style>
+    body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; margin: 0; padding: 40px; background:#f6f8fa; color:#0b1220; }
+    header { text-align:center; margin-bottom: 2rem; }
+    h1 { margin: 0; font-size: 2rem; }
+    p.lead { color:#374151; margin-top: .5rem; }
+    .card { max-width: 720px; margin: 0 auto; background:white; padding: 24px; border-radius: 8px; box-shadow: 0 6px 18px rgba(13,18,25,0.06); }
+    footer { text-align:center; margin-top: 2rem; color:#6b7280; font-size: .9rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>McGruder & Sons Contracting LLC</h1>
+    <p class="lead">Quality contracting services — welcome!</p>
+  </header>
+
+  <main class="card">
+    <section>
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:info@example.com">info@example.com</a></p>
+      <p>Phone: (555) 555-5555</p>
+    </section>
+
+    <section>
+      <h2>About</h2>
+      <p>We provide residential and commercial contracting services. This site is live via GitHub Pages.</p>
+    </section>
+  </main>
+
+  <footer>
+    © <span id="year"></span> McGruder & Sons Contracting LLC
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
